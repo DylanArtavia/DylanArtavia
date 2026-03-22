@@ -1,6 +1,6 @@
 # 👋 Hola, soy Dylan
 
-💻 Desarrollador enfocado en Java y aplicaciones de escritorio, con interés en la concurrencia y sistemas cliente-servidor.
+💻 Desarrollador enfocado en Java y aplicaciones de escritorio.
 
 ---
 
